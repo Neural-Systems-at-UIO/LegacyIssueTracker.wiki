@@ -5,5 +5,5 @@ This repository collects issues/requests for software related to visual alignmen
 * LocaliZoom
 * MeshView
 * LandmarkReg
-* LocaliZoom-nonlinear
+* [LocaliZoom-nonlinear](https://github.com/Neural-Systems-at-UIO/VisuAlign/wiki/LocaliZoom-nonlinear)
 * VisuAlign-nonlinear
