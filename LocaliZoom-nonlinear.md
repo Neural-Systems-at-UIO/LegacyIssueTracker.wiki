@@ -6,8 +6,9 @@ URL: https://www.nesys.uio.no/NonLinTest/
 
 This method is expected to bring up a single series, and as it involves logging in into Navigator, series can be private too
 
- 1. provide N3 credentials
- 2. copy a LocaliZoom link from N3 (simply start LocaliZoom from N3), such as http://cmbn-navigator.uio.no/navigator/filmstripzoom/filmstripzoom.html?atlas=200000&series=5946&preview=WHSRatv2Preview.png
+ 1. open https://www.nesys.uio.no/NonLinTest/
+ 2. provide N3 credentials
+ 3. copy a LocaliZoom link from N3 (simply start LocaliZoom from N3), such as http://cmbn-navigator.uio.no/navigator/filmstripzoom/filmstripzoom.html?atlas=200000&series=5946&preview=WHSRatv2Preview.png
 
 An intermediate page (https://www.nesys.uio.no/NonLinTest/login.php) is expected to inform you if login is successful ("You are successfully logged in. Continue") or failed ("You are not logged in."), and in case of success clicking "Continue" opens the actual viewer link, something like https://www.nesys.uio.no/NonLinTest/filmstripzoom.html?atlas=200000&series=5946&preview=WHSRatv2Preview.png
 
